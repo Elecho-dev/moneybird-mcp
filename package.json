@@ -1,0 +1,48 @@
+{
+  "name": "moneybird-mcp",
+  "version": "0.1.0",
+  "description": "Model Context Protocol server for Moneybird — contacts, sales invoices, receipts and bank mutations.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "moneybird-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    ".env.example"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "smoke": "tsx scripts/smoke.ts",
+    "format": "prettier --write \"src/**/*.ts\""
+  },
+  "keywords": [
+    "moneybird",
+    "mcp",
+    "model-context-protocol",
+    "accounting",
+    "boekhouding",
+    "elecho"
+  ],
+  "author": "Jasper / Elecho",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "dotenv": "^16.4.5",
+    "undici": "^6.21.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "prettier": "^3.4.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
